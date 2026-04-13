@@ -1,0 +1,6 @@
+{
+  "name": "Markdown to Word Converter",
+  "description": "Upload a Markdown file and convert it to a Microsoft Word (.docx) document.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
